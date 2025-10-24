@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Stream Pro (SSE)</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <main class="container">
+    <h1>🔴 Stream Pro – Métricas en vivo (SSE)</h1>
+    <section class="controls">
+      <button id="start">Conectar</button>
+      <button id="stop" disabled>Detener</button>
+      <span id="status" class="status">Desconectado</span>
+    </section>
+    <section class="cards">
+      <div class="card"><h3>Timestamp</h3><p id="ts">—</p></div>
+      <div class="card"><h3>Carga (1m)</h3><p id="load1">—</p></div>
+      <div class="card"><h3>Mem libre / total (MB)</h3><p id="mem">—</p></div>
+      <div class="card"><h3>Random</h3><p id="rand">—</p></div>
+    </section>
+    <section>
+      <h3>Últimos eventos</h3>
+      <ul id="log" class="log"></ul>
+    </section>
+  </main>
+  <script src="app.js"></script>
+</body>
+</html>
